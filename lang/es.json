@@ -199,7 +199,10 @@
     "ToggleControls": "Alternar controles",
     "Close": "Cerrar ventana"
   },
-  "IMAGE_POPOUT.AltText": "Una imagen destacada: el sujeto es desconocido."
+  "IMAGE_POPOUT.AltText": "Una imagen destacada: el sujeto es desconocido.",
+  "DIALOG": {
+    "InputQueryWarning": "Todo lo que pongas aquí se compartirá con el Usuario \"<strong>{user}</strong>\". Por favor, ten cuidado de compartir información sensible."
+  }
 },
 
 "AUDIO": {
@@ -597,9 +600,10 @@
     "Unlock": "Desbloquear",
     "Warning": "Está intentando desbloquear la edición de un compendio que no pertenece a este mundo. Cualquier cambio que realice en este compendio podría perderse si el sistema o módulo al que pertenece se actualiza. Puede que desee duplicar el compendio en el mundo en su lugar. ¿Cómo desea continuar?"
   },
-  "CannotViewWarning": "No tiene permisos suficientes para ver este compendio.",
+  "CannotViewWarning": "No tiene permisos suficientes para ver este Compendio.",
   "ModifyLocked": "No puedes modificar el contenido de este compendio ya que está bloqueado.",
-  "ModifyPermissionDenied": "No tienes permisos para modificar este compendio.",
+  "ModifyPermissionDenied": "No tienes permisos para modificar este Compendio.",
+  "CreatePermissionDenied": "No tienes permisos para crear un Compendio.",
   "OwnershipInheritBelow": "Heredar del rol inferior",
   "OwnershipReset": "Restablecer valores",
   "ART": {
@@ -765,7 +769,7 @@
   "Ctrl": "Control",
   "CtrlAbbr": "CTRL",
   "CtrlClickDrag": "{mod} + clic + arrastrar",
-  "Alt": "Alt",
+  "Alt": "ALT",
   "AltClick": "{alt} + clic",
   "AltClickDrag": "{alt} + clic + arrastrar",
   "CtrlClick": "{mod} + clic",
@@ -1242,6 +1246,7 @@
   "NoWebGL2": "Tu navegador actualmente no soporta el renderizado WebGL versión 2 requerido para que Foundry funcione correctamente. Pueden ocurrir errores o anomalías gráficas.",
   "BackgroundTextureSize": "Estás usando una textura de fondo de escena con dimensiones de {width}px por {height}px. Una o ambas dimensiones superan el tamaño máximo de textura de {max}px compatible con tu dispositivo.",
   "InvalidAdminCredentials": "El usuario o la contraseña de administrador del servidor proporcionada no es válida. Si olvidaste tus credenciales, deberás eliminar manualmente el archivo <strong>Config/admin.txt</strong> de tu carpeta de datos de usuario.",
+  "TooManyAdminAttempts": "Se ha superado el número de intentos máximo de autenticación de un administrador. Inténtelo de nuevo dentro de unos minutos.",
   "LoadPackages": "La solicitud para explorar los paquetes existentes falló al conectarse con el servidor de Foundry. Asegúrate de que la aplicación tenga permiso para realizar conexiones salientes.",
   "NoTargetUsersForWhisper": "No existe el usuario al que intenta susurrar el mensaje. Verifica que está bien escrito o prueba con \"/w [nombre de usuario]\".",
   "CantWhisper": "No tienes permiso para enviar mensajes susurrados a otros usuarios.",
@@ -1825,7 +1830,17 @@
   "UnlockBar": "Desbloquear barra de macros",
   "EmptySlot": "Ranura vacía {slot}",
   "CannotOverwrite": "No se puede sobrescribir esta macro ya que la barra de macros está bloqueada.",
+  "AuthoredBy": "by",
+  "APPROVAL": {
+    "Approve": "Aprobar Macro",
+    "Required": "La Macro \"{name}\" debe ser aprobada por un Gamemaster antes de que la puedas ejecutar.",
+    "Risk": "Un script malicioso podría modificar o borrar aquellos datos a los que el usuario que lo ejecute tenga acceso. Aprueba solo código que hayas revisado y comprendes lo que hace.",
+    "Unapproved": "Esta Macro script debe ser aprobada por un Gamemaster antes de que la puedan ejecutar otros usuarios.",
+    "UnknownAuthor": "un Usuario desconocido",
+    "Warning": "Aprobando Macro \"<strong>{name}</strong>\", cuyo autor es {author}, permite que cualquier usuario con permisos la pueda ejecutar en su propio cliente, incluidos Gamemasters, sin ninguna confirmación adicional."
+  },
   "FIELDS": {
+    "approver.label": "Aprobador",
     "command.label": "Comando"
   }
 },
@@ -2019,7 +2034,7 @@
 "SCENE.Activate": "Activar",
 "SCENE.Audio": "Audio",
 "SCENE.BackgroundScale": "Escala de la escena",
-"SCENE.BackgroundScaleHint": "Usa MAYÚS+Rueda ratón o MAYÚS+Flecha arriba y MAYÚS+Flecha abajo para ajustar la escala de la escena",
+"SCENE.BackgroundScaleHint": "Usa MAYÚS + desplazamiento o MAYÚS + flecha arriba y MAYÚS + flecha abajo para ajustar la escala de la escena",
 "SCENE.CaptureInitialViewPosition": "Posición de la vista del lienzo capturada como vista inicial en el formulario de configuración de la escena.",
 "SCENE.CurrentLevel": "Nivel actual",
 "SCENE.Darkness": "Oscuridad",
@@ -2057,7 +2072,7 @@
 "SCENE.GridMeasurement": "Medición",
 "SCENE.GridMechanics": "Mecánicas",
 "SCENE.GridSizeError": "Este cambio de tamaño reduciría el tamaño de la rejilla por debajo del mínimo de 50px. Si desea reducir a este tamaño, cambie la escena a sin rejilla y configure una nueva cuadrícula después del cambio de tamaño.",
-"SCENE.GridResizeHint" : "Use ALT+rueda del ratón o ALT+flecha arriba y ALT+flecha Abajo para ajustar el tamaño de la rejilla.",
+"SCENE.GridResizeHint" : "Use ALT + desplazamiento o ALT + flecha arriba y ALT + flecha Abajo para ajustar el tamaño de la rejilla.",
 "SCENE.GridPosition": "Compensación de escena",
 "SCENE.GridPositionHint": "Usa las teclas de flechas para ajustar la compensación de la escena.",
 "SCENE.GridReset": "Restablecer cambios",
@@ -3230,6 +3245,7 @@
   "ErrorMustSelectUser": "Debes seleccionar un usuario para iniciar sesión.",
   "ErrorUserDoesNotExist": "El usuario especificado, \"{user}\", no existe.",
   "ErrorInvalidPassword": "¡La contraseña proporcionada para {user} es inválida!",
+  "ErrorTooManyAttempts": "Demasiados intentos de autenticarse como el usuario {user}. Vuelve a intentarlo en unos minutos.",
   "ErrorBanned": "¡{user} no tiene permiso para acceder a este mundo!",
   "LoginSuccess": "Se ha autentificado como {user} con éxito, ¡uniéndose a la partida!",
   "WorldPendingSetup": "El mundo aún no está preparado. Por favor espera a que inicie sesión el Gamemaster y complete la configuración antes de intentar unirte."
@@ -3345,7 +3361,7 @@
 "PERMISSION.JournalCreate": "Crear entradas de diario",
 "PERMISSION.JournalCreateHint": "Permitir a los usuarios con este rol crear nuevas entradas de diario en la barra lateral del diario.",
 "PERMISSION.MacroScript": "Modificar macros de script y ejecutar comportamientos de script en regiones",
-"PERMISSION.MacroScriptHint": "Permitir a los usuarios con este rol usar macros de JavaScript que acceden a la API de Foundry y ejecutar Comportamientos de Script en Regiones de Escena.",
+"PERMISSION.MacroScriptHint": "Permitir a los usuarios con este rol crear, actualizar y borrar macros de JavaScript que acceden a la API de Foundry y ejecutar scripts de comportamientos de regiones.",
 "PERMISSION.ManualRolls": "Realizar tiradas manuales",
 "PERMISSION.ManualRollsHint": "Permite a los usuarios con este rol la opción de ingresar tiradas manualmente.",
 "PERMISSION.MessageWhisper": "Susurrar mensajes privados",
@@ -3895,6 +3911,8 @@
     "empty": "Vacío",
     "visible": "Visible para algunos jugadores",
     "hidden": "Oculto para los jugadores",
+    "attachedToToken": "Conectada a una ficha",
+    "attachedToHiddenToken": "Conectada a una ficha oculta",
     "locked": "Bloqueado"
   },
   "Filter": {
